@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>대전수소기업협의회 새 글</title>
-    <link>https://your-domain.kr/</link>
-    <atom:link href="https://your-domain.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <link>https://daejeon-h2.github.io/</link>
+    <atom:link href="https://daejeon-h2.github.io/rss.xml" rel="self" type="application/rss+xml"/>
     <description>대전수소기업협의회의 공지사항, 활동소식, 협의안건 새 글 알림</description>
     <language>ko-kr</language>
     <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0900</lastBuildDate>
@@ -12,48 +12,48 @@
     <!-- 새 글은 맨 위에 <item>을 추가하고 lastBuildDate를 갱신하세요 -->
     <item>
       <title>대전수소기업협의회 홈페이지 개설 안내</title>
-      <link>https://your-domain.kr/notice.html#notice-2026-12-homepage</link>
-      <guid isPermaLink="true">https://your-domain.kr/notice.html#notice-2026-12-homepage</guid>
+      <link>https://daejeon-h2.github.io/notice.html#notice-2026-12-homepage</link>
+      <guid isPermaLink="true">https://daejeon-h2.github.io/notice.html#notice-2026-12-homepage</guid>
       <category>공지</category>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
       <description>공지사항, 활동소식, 협의안건, 추진계획, 자료실을 홈페이지에서 확인할 수 있습니다.</description>
     </item>
     <item>
       <title>대전수소기업협의회 창립총회 개최</title>
-      <link>https://your-domain.kr/news-2026-12-founding.html</link>
-      <guid isPermaLink="true">https://your-domain.kr/news-2026-12-founding.html</guid>
+      <link>https://daejeon-h2.github.io/news-2026-12-founding.html</link>
+      <guid isPermaLink="true">https://daejeon-h2.github.io/news-2026-12-founding.html</guid>
       <category>창립총회</category>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
       <description>창립 회원사 21개사와 함께 대전수소기업협의회가 출범했습니다. 초대 회장에 강인용 회장이 취임했습니다.</description>
     </item>
     <item>
       <title>[협의안건] 수소충전소 운영시간 확대 및 보조금 개선 건의</title>
-      <link>https://your-domain.kr/agenda.html#agenda-2026-04</link>
-      <guid isPermaLink="true">https://your-domain.kr/agenda.html#agenda-2026-04</guid>
+      <link>https://daejeon-h2.github.io/agenda.html#agenda-2026-04</link>
+      <guid isPermaLink="true">https://daejeon-h2.github.io/agenda.html#agenda-2026-04</guid>
       <category>협의안건</category>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
       <description>창립 준비 단계 현장 방문 결과를 바탕으로 충전소 야간 운영 지원과 보조금 지급 기준 개선을 건의하는 안건이 상정되었습니다.</description>
     </item>
     <item>
       <title>수소 모빌리티 기술 세미나 개최</title>
-      <link>https://your-domain.kr/news-2026-10-seminar.html</link>
-      <guid isPermaLink="true">https://your-domain.kr/news-2026-10-seminar.html</guid>
+      <link>https://daejeon-h2.github.io/news-2026-10-seminar.html</link>
+      <guid isPermaLink="true">https://daejeon-h2.github.io/news-2026-10-seminar.html</guid>
       <category>세미나</category>
       <pubDate>Thu, 15 Oct 2026 09:00:00 +0900</pubDate>
       <description>연료전지 차량 핵심부품 국산화 사례와 지역 공급망 협력 방안을 공유했습니다.</description>
     </item>
     <item>
       <title>지역 수소충전소 현장 방문</title>
-      <link>https://your-domain.kr/news-2026-09-site-visit.html</link>
-      <guid isPermaLink="true">https://your-domain.kr/news-2026-09-site-visit.html</guid>
+      <link>https://daejeon-h2.github.io/news-2026-09-site-visit.html</link>
+      <guid isPermaLink="true">https://daejeon-h2.github.io/news-2026-09-site-visit.html</guid>
       <category>현장방문</category>
       <pubDate>Thu, 03 Sep 2026 09:00:00 +0900</pubDate>
       <description>지역 수소충전소 운영 현황과 애로사항을 듣고 개선 과제를 정리했습니다.</description>
     </item>
     <item>
       <title>지역 대학과 수소 인력양성 업무협약 체결</title>
-      <link>https://your-domain.kr/news-2026-07-mou.html</link>
-      <guid isPermaLink="true">https://your-domain.kr/news-2026-07-mou.html</guid>
+      <link>https://daejeon-h2.github.io/news-2026-07-mou.html</link>
+      <guid isPermaLink="true">https://daejeon-h2.github.io/news-2026-07-mou.html</guid>
       <category>협약</category>
       <pubDate>Tue, 21 Jul 2026 09:00:00 +0900</pubDate>
       <description>현장실습, 공동 교육과정 개발, 채용 연계를 함께 추진합니다.</description>

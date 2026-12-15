@@ -61,5 +61,5 @@ User-agent: CCBot
 Allow: /
 
 # ----- 사이트맵 / AI 요약 -----
-Sitemap: https://your-domain.kr/sitemap.xml
-# AI용 요약: https://your-domain.kr/llms.txt
+Sitemap: https://daejeon-h2.github.io/sitemap.xml
+# AI용 요약: https://daejeon-h2.github.io/llms.txt

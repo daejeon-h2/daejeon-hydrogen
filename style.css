@@ -778,12 +778,12 @@ td a.sub { display: inline; margin-left: 6px; font-size: .85rem; }
 
 /* =========================================================
    일러스트 (2026-12) : 홈 첫 화면 수소 도시 그림 · 페이지 머리 분자 무늬
-   그림 파일 : assets/img/hero-scene.svg, assets/img/pattern-molecules.svg
+   그림 파일 : hero-scene.svg, pattern-molecules.svg
    ========================================================= */
 .hero { padding: 92px 0 calc(clamp(150px, 19vw, 300px) + 28px); }
 .hero-scene { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: clamp(150px, 19vw, 300px); object-fit: cover; object-position: center bottom; pointer-events: none; }
 .hero-grid { z-index: 1; }
-.page-hero { position: relative; background: var(--sky-hero) url("../img/pattern-molecules.svg") no-repeat right max(4vw, 16px) center / auto 84%; }
+.page-hero { position: relative; background: var(--sky-hero) url("pattern-molecules.svg") no-repeat right max(4vw, 16px) center / auto 84%; }
 @media (max-width: 760px) { .page-hero { background-image: none; } .hero { padding-top: 64px; } }
 @media print { .hero-scene { display: none; } .page-hero { background-image: none; } }
 
