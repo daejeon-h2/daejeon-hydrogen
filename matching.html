@@ -108,43 +108,15 @@
         <div class="section-head split">
           <div>
             <h2 class="mt-0">요청 목록</h2>
-            <p class="muted" style="margin:0">※ 예시 요청입니다. 연락처는 공개하지 않고 사무국을 통해 연결합니다.</p>
+            <p class="muted" style="margin:0">연락처는 공개하지 않고 사무국을 통해 연결합니다.</p>
           </div>
         </div>
-        <div class="filter-bar" data-filter-group="#req-list" role="group" aria-label="요청 유형 필터"><button class="active" data-filter="all">전체</button><button data-filter="part">부품·기술 찾기</button><button data-filter="site">실증 장소 찾기</button><button data-filter="project">공동 과제 파트너</button><button data-filter="equip">시험·장비 공유</button></div>
-        <div class="notice-list" id="req-list">
-          <details class="notice req" id="R-2026-04" data-cat="part" data-search-item>
-            <summary><span class="tag green">모집중</span><span class="tag">부품·기술 찾기</span><strong data-search-title>수소충전소 압축기용 고압 씰 국산 공급처를 찾습니다</strong><time datetime="2026-12-10">2026.12.10</time></summary>
-            <div class="notice-body">
-              <dl class="facts"><dt>요청 번호</dt><dd>R-2026-04</dd><dt>요청 회원사</dt><dd>○○충전 · 충전 인프라</dd><dt>마감</dt><dd>2027-01-31</dd></dl>
-              <p>충전소 압축기 정비에 쓰는 고압 씰을 수입품 대신 국산으로 바꾸려 합니다. 시제품 시험에 협조할 수 있는 부품 기업을 찾습니다.</p>
-              <p><a href="#request-form" class="btn btn-primary btn-sm" data-fill="R-2026-04">이 요청에 연결 신청</a></p>
-            </div>
-          </details>
-          <details class="notice req" id="R-2026-03" data-cat="site" data-search-item>
-            <summary><span class="tag green">모집중</span><span class="tag">실증 장소 찾기</span><strong data-search-title>건물용 연료전지 1년 실증 운전이 가능한 건물을 찾습니다</strong><time datetime="2026-12-08">2026.12.08</time></summary>
-            <div class="notice-body">
-              <dl class="facts"><dt>요청 번호</dt><dd>R-2026-03</dd><dt>요청 회원사</dt><dd>○○파워 · 연료전지·발전</dd><dt>마감</dt><dd>2027-02-28</dd></dl>
-              <p>도시가스 배관이 들어와 있고 연중 열 수요가 있는 공공·민간 건물을 찾습니다. 설치·운영 비용은 요청 기업이 부담합니다.</p>
-              <p><a href="#request-form" class="btn btn-primary btn-sm" data-fill="R-2026-03">이 요청에 연결 신청</a></p>
-            </div>
-          </details>
-          <details class="notice req" id="R-2026-02" data-cat="project" data-search-item>
-            <summary><span class="tag green">모집중</span><span class="tag">공동 과제 파트너</span><strong data-search-title>수전해 스택 소재 국책과제 컨소시엄 참여 기업을 모집합니다</strong><time datetime="2026-12-05">2026.12.05</time></summary>
-            <div class="notice-body">
-              <dl class="facts"><dt>요청 번호</dt><dd>R-2026-02</dd><dt>요청 회원사</dt><dd>○○하이텍 · 생산·수전해</dd><dt>마감</dt><dd>(공고 마감일 입력)</dd></dl>
-              <p>수전해 분리막·전극 소재 국산화 과제에 함께할 스택 제조사와 시험 기관을 찾습니다.</p>
-              <p><a href="#request-form" class="btn btn-primary btn-sm" data-fill="R-2026-02">이 요청에 연결 신청</a></p>
-            </div>
-          </details>
-          <details class="notice req" id="R-2026-01" data-cat="equip" data-search-item>
-            <summary><span class="tag gray">연결 완료</span><span class="tag">시험·장비 공유</span><strong data-search-title>수소 누출 감지 센서 성능 시험 장비를 함께 쓰고 싶습니다</strong><time datetime="2026-12-03">2026.12.03</time></summary>
-            <div class="notice-body">
-              <dl class="facts"><dt>요청 번호</dt><dd>R-2026-01</dd><dt>요청 회원사</dt><dd>○○세이프티 · 충전 인프라</dd><dt>마감</dt><dd>-</dd></dl>
-              <p>센서 응답 시간 시험 장비 공동 활용을 요청했고, 협력회원 기관과 연결되었습니다.</p>
-              
-            </div>
-          </details>
+        <div class="card empty-req">
+          <div class="empty-ic" aria-hidden="true">🤝</div>
+          <h3>첫 요청을 기다립니다</h3>
+          <p>찾는 부품·기술, 실증할 장소, 공동 과제 파트너가 있다면 요청을 올려 주세요.<br>사무국이 확인한 뒤 이 목록에 게시하고, 맞는 회원사를 연결해 드립니다.</p>
+          <ul class="empty-kinds"><li>부품·기술 찾기</li><li>실증 장소 찾기</li><li>공동 과제 파트너</li><li>시험·장비 공유</li></ul>
+          <a href="#request-form" class="btn btn-primary">요청 등록하기</a>
         </div>
       </div>
     </section>

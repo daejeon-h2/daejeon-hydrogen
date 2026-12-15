@@ -809,3 +809,11 @@ td a.sub { display: inline; margin-left: 6px; font-size: .85rem; }
 /* 실제 사진 */
 .photo img { height: auto; object-position: center 55%; background: #e6eef2; }
 .article-photo .photo img { aspect-ratio: 1800 / 880; }
+
+/* 수요·협력 요청 — 등록된 요청이 없을 때 */
+.empty-req { text-align: center; padding: 44px 28px; }
+.empty-req .empty-ic { font-size: 2.2rem; line-height: 1; margin-bottom: 12px; }
+.empty-req h3 { font-size: 1.25rem; margin: 0 0 10px; }
+.empty-req p { color: var(--muted); margin: 0 auto 18px; max-width: 560px; line-height: 1.7; }
+.empty-kinds { list-style: none; padding: 0; margin: 0 0 22px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.empty-kinds li { font-size: .85rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: var(--sky-hero, #e8f6f8); color: #0b6e6e; }
