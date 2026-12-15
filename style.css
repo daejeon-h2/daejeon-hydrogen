@@ -808,8 +808,4 @@ td a.sub { display: inline; margin-left: 6px; font-size: .85rem; }
 
 /* 실제 사진 */
 .photo img { height: auto; object-position: center 55%; background: #e6eef2; }
-.photo-wide { grid-column: 1 / -1; }
-.photo-wide img { aspect-ratio: 1800 / 880; }
 .article-photo .photo img { aspect-ratio: 1800 / 880; }
-.gallery-grid .gallery-item:only-child { grid-column: 1 / -1; }
-.gallery-grid .gallery-item:only-child img { aspect-ratio: 1800 / 880; }

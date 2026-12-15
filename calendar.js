@@ -8,7 +8,7 @@
    ※ 아래 일정은 예시입니다. 수정하면 calendar.ics(일정 구독 파일)도 함께 고치세요.
    ========================================================= */
 const CALENDAR_EVENTS = [
-  { date: "2026-12-02", time: "", title: "대전수소기업협의회 창립총회", place: "(장소 입력)", type: "meeting", link: "news-2026-12-founding.html" },
+  { date: "2026-12-02", time: "14:00", title: "대전수소기업협의회 창립총회·출범식", place: "대전상공회의소 2층 대회의실", type: "meeting", link: "news-2026-12-founding.html" },
   { date: "2026-12-04", time: "10:00", title: "정책·제도 분과 회의", place: "협의회 회의실", type: "meeting" },
   { date: "2026-12-10", time: "15:00", title: "대전시 수소정책 간담회", place: "대전시청 회의실", type: "meeting" },
   { date: "2026-12-15", time: "13:30", title: "수소 안전관리 실무 교육", place: "(장소 입력)", type: "edu", link: "notice.html#notice-2026-12-safety-edu" },
