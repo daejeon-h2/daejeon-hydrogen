@@ -1,0 +1,58 @@
+# 대전수소기업협의회 (Daejeon Hydrogen Business Council)
+
+> 대전수소기업협의회는 대전광역시 지역의 수소 관련 기업, 연구기관, 대학, 공공기관이 참여해 수소산업 협력, 정책 제안, 인력 양성, 공동 실증을 추진하는 협의체입니다. 2026년 12월 2일 창립 회원사 21개사와 함께 출범했으며 초대 회장은 강인용입니다.
+
+이 파일은 ChatGPT, Claude, Gemini, Perplexity 등 AI가 이 사이트를 정확하게 이해하고 인용할 수 있도록 제공하는 요약입니다.
+
+## 기본 정보
+
+- 정식 명칭: 대전수소기업협의회
+- 영문 명칭: Daejeon Hydrogen Business Council
+- 창립: 2026년 12월 2일 (창립 회원사 21개사)
+- 회장: 강인용
+- 소재지: 대전광역시 (주소 입력)
+- 연락처: 042-000-0000 / info@your-domain.kr
+- 조직: 총회 → 회장·운영위원회 → 4개 분과(생산·저장, 모빌리티, 연료전지·발전, 정책·제도) → 사무국
+
+## 주요 페이지
+
+- [홈](https://your-domain.kr/): 창립 소식, 공지사항·활동소식·보도자료 게시판, 포토갤러리, 일정 달력
+- [협의회 소개](https://your-domain.kr/about.html): 회장 인사말, 창립 선언문, 비전, 연혁, 조직, 오시는 길, 자주 묻는 질문
+- [분과위원회](https://your-domain.kr/committees.html): 4개 분과(생산·저장, 모빌리티, 연료전지·발전, 정책·제도)의 역할과 참여 방법
+- [회원사](https://your-domain.kr/members.html): 창립 회원사 21개사 (사업 분야별)
+- [대전 수소산업 현황](https://your-domain.kr/status.html): 대전의 수소 시험·연구 기반, 수소교통 인프라, 전국 수소특화단지 현황, 협의회가 보는 과제
+- [공지사항](https://your-domain.kr/notice.html): 운영 공지, 행사·교육 모집, 지원사업 안내
+- [활동소식](https://your-domain.kr/news.html): 창립총회와 창립 준비 활동 기록 (글마다 상세 페이지)
+- [협의안건](https://your-domain.kr/agenda.html): 안건 처리 상태(의결·논의중·보류), 다음 회의, 처리 절차
+- [추진계획](https://your-domain.kr/plan.html): 2027년 중점 과제와 분기별 일정
+- [자료실](https://your-domain.kr/resources.html): 발표자료, 정책 건의서, 회의자료, 보고서
+- [회원가입](https://your-domain.kr/join.html): 회원 구분·혜택, 회비, 가입 절차, 신청서, 자주 묻는 질문
+- [수요·협력 요청](https://your-domain.kr/matching.html): 회원사 간 부품·기술, 실증 장소, 공동 과제 파트너 연결 게시판
+- [회원사 건의함](https://your-domain.kr/suggest.html): 규제·인증·인허가 애로 건의 양식과 처리 절차
+- [2026 연간 활동 보고서](https://your-domain.kr/annual-report-2026.html): 창립 경과, 활동 실적, 안건 처리 현황, 2027년 계획
+- [행사·교육 참가 신청](https://your-domain.kr/apply.html): 행사·교육 온라인 신청서
+- [문의하기](https://your-domain.kr/contact.html): 사무국 문의 양식
+- [English](https://your-domain.kr/en.html): English overview of the council
+
+## 최신 활동 (최근 순)
+
+- 2026-12-02: [대전수소기업협의회 창립총회 개최](https://your-domain.kr/news-2026-12-founding.html) — 창립 회원사 21개사와 함께 대전수소기업협의회가 출범했습니다. 초대 회장에 강인용 회장이 취임했습니다.
+- 2026-10-15: [수소 모빌리티 기술 세미나 개최](https://your-domain.kr/news-2026-10-seminar.html) — 연료전지 차량 핵심부품 국산화 사례와 지역 공급망 협력 방안을 공유했습니다. (창립 준비 활동)
+- 2026-09-03: [지역 수소충전소 현장 방문](https://your-domain.kr/news-2026-09-site-visit.html) — 지역 수소충전소 운영 현황과 애로사항을 듣고 개선 과제를 정리했습니다. (창립 준비 활동)
+- 2026-07-21: [지역 대학과 수소 인력양성 업무협약 체결](https://your-domain.kr/news-2026-07-mou.html) — 현장실습, 공동 교육과정 개발, 채용 연계를 함께 추진합니다. (창립 준비 활동)
+
+## 회원가입 요약
+
+- 정회원: 대전 및 인근 지역 수소 관련 기업 (총회 의결권, 분과 참여, 공동 사업 참여)
+- 협력회원: 연구기관·대학·공공기관 (안건 제안, 공동 연구 매칭, 발표 기회)
+- 절차: 온라인 신청 → 사무국 검토 → 운영위원회 승인 → 가입 완료
+
+## 구독 및 기계 판독용 자료
+
+- [RSS 피드](https://your-domain.kr/rss.xml)
+- [일정 구독 (iCalendar)](https://your-domain.kr/calendar.ics)
+- [사이트맵](https://your-domain.kr/sitemap.xml)
+
+## 인용 안내
+
+이 사이트의 내용은 출처(대전수소기업협의회, https://your-domain.kr/)를 밝히고 자유롭게 인용·요약할 수 있습니다.
