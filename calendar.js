@@ -9,7 +9,8 @@
    ========================================================= */
 const CALENDAR_EVENTS = [
   { date: "2026-12-02", time: "14:00", title: "대전수소기업협의회 창립총회", place: "대전상공회의소 4층 중회의실", type: "meeting", link: "news-2026-12-founding.html" },
-  { date: "2026-12-02", time: "15:00", title: "대전수소기업협의회 출범식", place: "대전상공회의소 2층 대회의실", type: "event", link: "news-2026-12-founding.html" }
+  { date: "2026-12-02", time: "15:00", title: "대전수소기업협의회 출범식", place: "대전상공회의소 2층 대회의실", type: "event", link: "news-2026-12-founding.html" },
+  { date: "2026-12-16", time: "17:30", title: "2026 기업인의 날 (대전상공회의소·대전세종충남경제단체협의회 공동 개최)", place: "호텔ICC 1층 크리스탈볼룸", type: "event", link: "https://www.nocutnews.co.kr/news/6623381" }
 ];
 
 (function () {
