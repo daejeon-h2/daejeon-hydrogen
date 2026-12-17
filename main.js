@@ -82,7 +82,7 @@ function showMsg(form, text, ok) {
 }
 
 const FORM_TEXT = {
-  join: { ok: "가입 신청이 접수되었습니다. 사무국 검토 후 연락드리겠습니다.", subject: (d) => "[회원가입 신청] " + (d.company || "") },
+  join: { ok: "가입 신청이 접수되었습니다. 사무국이 검토한 뒤 승인 결과를 이메일로 알려 드리며, 승인 메일을 받으시면 가입이 확정됩니다.", subject: (d) => "[회원가입 신청] " + (d.company || "") },
   apply: { ok: "참가 신청이 접수되었습니다. 사무국이 확인 메일을 보내 드립니다.", subject: (d) => "[참가 신청] " + (d.event || "") + " - " + (d.company || "") },
   contact: { ok: "문의가 접수되었습니다. 확인 후 답변드리겠습니다.", subject: (d) => "[문의] " + (d.type || "") + " - " + (d.subject || "") },
   request: { ok: "접수되었습니다. 사무국이 확인한 뒤 게시하거나 상대 회원사와 연결해 드립니다.", subject: (d) => "[수요·협력] " + (d.mode || "") + " - " + (d.title || "") },
