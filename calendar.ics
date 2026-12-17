@@ -16,21 +16,21 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261202-10264805@daejeon-h2.github.io
+UID:20261202-3334704@daejeon-h2.github.io
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Asia/Seoul:20261202T140000
 DTEND;TZID=Asia/Seoul:20261202T160000
 SUMMARY:대전수소기업협의회 창립총회
 LOCATION:대전상공회의소 4층 중회의실
-URL:https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-founding.html
+URL:https://daejeon-h2.github.io/daejeon-hydrogen/news-2026-12-founding.html
 END:VEVENT
 BEGIN:VEVENT
-UID:20261202-52668294@daejeon-h2.github.io
+UID:20261202-92212333@daejeon-h2.github.io
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Asia/Seoul:20261202T150000
 DTEND;TZID=Asia/Seoul:20261202T170000
 SUMMARY:대전수소기업협의회 출범식
 LOCATION:대전상공회의소 2층 대회의실
-URL:https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-founding.html
+URL:https://daejeon-h2.github.io/daejeon-hydrogen/news-2026-12-founding.html
 END:VEVENT
 END:VCALENDAR
