@@ -825,3 +825,12 @@ td a.sub { display: inline; margin-left: 6px; font-size: .85rem; }
 .officers > .officer strong { display: block; font-size: 1.05rem; }
 .officers > .officer small { display: block; color: var(--muted); font-size: .85rem; }
 .officer:hover { border-color: var(--primary, #0aa3a3); }
+
+/* 함께하는 기관 — 실제 3곳 */
+.partner-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; max-width: 860px; margin: 0 auto; }
+@media (max-width: 620px) { .partner-grid { grid-template-columns: 1fr !important; } }
+a.partner { text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
+a.partner:hover { border-color: var(--primary, #0aa3a3); transform: translateY(-2px); }
+.partner .p-logo { font-weight: 800; font-size: 1.3rem; color: #0b6e6e; }
+a.partner { padding: 22px 16px; gap: 6px; }
+a.partner strong { font-size: 1.08rem; }
