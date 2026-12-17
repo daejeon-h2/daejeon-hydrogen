@@ -14,7 +14,7 @@
    ========================================================= */
 const SITE_CONFIG = {
   FORM_ENDPOINT: "",
-  CONTACT_EMAIL: "info@your-domain.kr",
+  CONTACT_EMAIL: "daejeoncci@djcci.kr",
   GA4_ID: "",
   NAVER_ANALYTICS_ID: "",
   KAKAO_CHANNEL_URL: ""   // 카카오톡 채널 주소 (예: "https://pf.kakao.com/_xxxxxx")

@@ -848,3 +848,17 @@ a.partner strong { font-size: 1.08rem; }
 .video-frame.playing .video-play { display: none; }
 .video-meta { margin-top: 12px; font-size: .88rem; }
 @media (max-width: 600px) { .video-play { width: 68px; height: 68px; } .video-play span { left: 27px; top: 21px; border-width: 13px 0 13px 20px; } }
+
+/* 홈 출범식 사진 띠 */
+.photo-band { background: var(--navy); }
+.photo-band img { width: 100%; height: 440px; object-fit: cover; object-position: center 42%; display: block; }
+.photo-band-text { color: #fff; padding: 22px 0; }
+.photo-band-text .container { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.photo-band-text .eyebrow { color: #9be7df; margin: 0; }
+.photo-band-text h2 { color: #fff; margin: 4px 0 0; font-size: clamp(1.2rem, 2.2vw, 1.6rem); }
+.btn.btn-light { background: #fff; color: var(--navy); border: 0; }
+.btn.btn-light:hover { background: var(--sky); text-decoration: none; }
+@media (max-width: 720px) { .photo-band img { height: 230px; } .photo-band-text { padding: 18px 0; } }
+/* 선 아이콘 */
+.card .icon.line-icon { color: var(--teal); background: var(--sky); }
+.card .icon.line-icon svg { display: block; }
