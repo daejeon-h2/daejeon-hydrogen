@@ -239,8 +239,7 @@ document.querySelectorAll("[data-kakao]").forEach((a) => {
     a.target = "_blank";
     a.rel = "noopener";
   } else {
-    a.title = "카카오톡 채널 주소 입력 전";
-    a.addEventListener("click", (e) => e.preventDefault());
+    a.style.display = "none";   // 채널 주소를 넣기 전에는 버튼을 숨김
   }
 });
 

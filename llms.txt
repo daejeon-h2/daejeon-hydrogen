@@ -1,6 +1,6 @@
 # 대전수소기업협의회 (Daejeon Hydrogen Business Council)
 
-> 대전수소기업협의회는 대전광역시 지역의 수소 관련 기업, 연구기관, 대학, 공공기관이 참여해 수소산업 협력, 정책 제안, 인력 양성, 공동 실증을 추진하는 협의체입니다. 2026년 12월 2일 창립 회원사 22개사와 함께 출범했으며 초대 회장은 강인용입니다.
+> 대전수소기업협의회는 대전과 대전상공회의소 관할 충남 지역의 수소 관련 기업이 모여 산업 현안에 공동 대응하고 공동 연구개발·기술사업화를 추진하는 협의체입니다. 2026년 12월 2일 대전상공회의소에서 출범했으며(출범 당시 21개사, 현재 창립 회원사 22개사) 초대 회장은 강인용 에이치앤파워㈜ 대표입니다.
 
 이 파일은 ChatGPT, Claude, Gemini, Perplexity 등 AI가 이 사이트를 정확하게 이해하고 인용할 수 있도록 제공하는 요약입니다.
 
@@ -8,44 +8,40 @@
 
 - 정식 명칭: 대전수소기업협의회
 - 영문 명칭: Daejeon Hydrogen Business Council
-- 창립: 2026년 12월 2일 (창립 회원사 22개사)
+- 창립: 2026년 12월 2일 (출범 당시 21개사, 현재 창립 회원사 22개사)
 - 회장: 강인용
 - 소재지: 대전광역시 서구 대덕대로176번길 51(둔산동) (우 35235)
 - 연락처: 042-480-3022~4 / info@your-domain.kr
-- 조직: 총회 → 회장·운영위원회 → 4개 분과(생산·저장, 모빌리티, 연료전지·발전, 정책·제도) → 사무국
+- 임원: 회장 강인용(에이치앤파워㈜), 부회장 임경태(㈜케이세라셀)·정재원(㈜삼진이앤아이)·최영종(㈜이노윌), 사무총장 최철민(㈜씨엠피), 감사 박길현(에스텍아이앤씨㈜)
 
 ## 주요 페이지
 
 - [홈](https://daejeon-h2.github.io/daejeon-hydrogen-1/): 창립 소식, 공지사항·활동소식·보도자료 게시판, 포토갤러리, 일정 달력
-- [협의회 소개](https://daejeon-h2.github.io/daejeon-hydrogen-1/about.html): 회장 인사말, 창립 선언문, 비전, 연혁, 조직, 오시는 길, 자주 묻는 질문
+- [협의회 소개](https://daejeon-h2.github.io/daejeon-hydrogen-1/about.html): 회장 인사, 설립 목적, 연혁, 조직·임원, 오시는 길, 자주 묻는 질문
 - [분과위원회](https://daejeon-h2.github.io/daejeon-hydrogen-1/committees.html): 4개 분과(생산·저장, 모빌리티, 연료전지·발전, 정책·제도)의 역할과 참여 방법
 - [회원사](https://daejeon-h2.github.io/daejeon-hydrogen-1/members.html): 창립 회원사 22개사 (사업 분야별)
-- [대전 수소산업 현황](https://daejeon-h2.github.io/daejeon-hydrogen-1/status.html): 대전의 수소 시험·연구 기반, 수소교통 인프라, 전국 수소특화단지 현황, 협의회가 보는 과제
-- [공지사항](https://daejeon-h2.github.io/daejeon-hydrogen-1/notice.html): 운영 공지, 행사·교육 모집, 지원사업 안내
-- [활동소식](https://daejeon-h2.github.io/daejeon-hydrogen-1/news.html): 창립총회와 창립 준비 활동 기록 (글마다 상세 페이지)
-- [협의안건](https://daejeon-h2.github.io/daejeon-hydrogen-1/agenda.html): 안건 처리 상태(의결·논의중·보류), 다음 회의, 처리 절차
-- [추진계획](https://daejeon-h2.github.io/daejeon-hydrogen-1/plan.html): 2027년 중점 과제와 분기별 일정
-- [자료실](https://daejeon-h2.github.io/daejeon-hydrogen-1/resources.html): 발표자료, 정책 건의서, 회의자료, 보고서
-- [회원가입](https://daejeon-h2.github.io/daejeon-hydrogen-1/join.html): 회원 구분·혜택, 회비, 가입 절차, 신청서, 자주 묻는 질문
+- [대전 수소산업 현황](https://daejeon-h2.github.io/daejeon-hydrogen-1/status.html): 대전의 수소 시험·연구 기반, 수소교통 인프라, 전국 수소특화단지 현황, 출범식 주제발표 요지
+- [공지사항](https://daejeon-h2.github.io/daejeon-hydrogen-1/notice.html): 협의회 운영 공지
+- [활동소식](https://daejeon-h2.github.io/daejeon-hydrogen-1/news.html): 창립총회·출범식, 주제발표, 회원사 합류 소식 (글마다 상세 페이지)
+- [협의안건](https://daejeon-h2.github.io/daejeon-hydrogen-1/agenda.html): 창립총회 안건과 결과
+- [추진 방향](https://daejeon-h2.github.io/daejeon-hydrogen-1/plan.html): 협의회 활동 방향과 출범식 주제발표의 제안
+- [자료실](https://daejeon-h2.github.io/daejeon-hydrogen-1/resources.html): 협의회 공개 자료
+- [회원가입](https://daejeon-h2.github.io/daejeon-hydrogen-1/join.html): 가입 안내와 신청서
 - [수요·협력 요청](https://daejeon-h2.github.io/daejeon-hydrogen-1/matching.html): 회원사 간 부품·기술, 실증 장소, 공동 과제 파트너 연결 게시판
 - [회원사 건의함](https://daejeon-h2.github.io/daejeon-hydrogen-1/suggest.html): 규제·인증·인허가 애로 건의 양식과 처리 절차
-- [2026 연간 활동 보고서](https://daejeon-h2.github.io/daejeon-hydrogen-1/annual-report-2026.html): 창립 경과, 활동 실적, 안건 처리 현황, 2027년 계획
 - [행사·교육 참가 신청](https://daejeon-h2.github.io/daejeon-hydrogen-1/apply.html): 행사·교육 온라인 신청서
 - [문의하기](https://daejeon-h2.github.io/daejeon-hydrogen-1/contact.html): 사무국 문의 양식
 - [English](https://daejeon-h2.github.io/daejeon-hydrogen-1/en.html): English overview of the council
 
 ## 최신 활동 (최근 순)
 
-- 2026-12-02: [대전수소기업협의회 창립총회 개최](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-founding.html) — 창립 회원사 22개사와 함께 대전수소기업협의회가 출범했습니다. 초대 회장에 강인용 회장이 취임했습니다.
-- 2026-10-15: [수소 모빌리티 기술 세미나 개최](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-10-seminar.html) — 연료전지 차량 핵심부품 국산화 사례와 지역 공급망 협력 방안을 공유했습니다. (창립 준비 활동)
-- 2026-09-03: [지역 수소충전소 현장 방문](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-09-site-visit.html) — 지역 수소충전소 운영 현황과 애로사항을 듣고 개선 과제를 정리했습니다. (창립 준비 활동)
-- 2026-07-21: [지역 대학과 수소 인력양성 업무협약 체결](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-07-mou.html) — 현장실습, 공동 교육과정 개발, 채용 연계를 함께 추진합니다. (창립 준비 활동)
+- 2026-12-15: [씨엔씨티에너지㈜, 창립 회원사로 합류](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-new-member.html) — 도시가스 공급 기업 씨엔씨티에너지㈜가 합류해 창립 회원사가 22개사가 되었습니다.
+- 2026-12-02: [출범식 주제발표 — 수소 R&D 방향과 대전 수소산업 진단](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-keynote.html) — 한국에너지기술연구원 강경수 단장과 강인용 회장이 수소산업의 방향과 대전의 과제를 발표했습니다.
+- 2026-12-02: [대전수소기업협의회 창립총회·출범식 개최](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-founding.html) — 대전·충남 수소기업이 모인 대전수소기업협의회가 출범했습니다. 초대 회장에 강인용 에이치앤파워㈜ 대표가 선출됐습니다.
 
-## 회원가입 요약
+## 회원가입
 
-- 정회원: 대전 및 인근 지역 수소 관련 기업 (총회 의결권, 분과 참여, 공동 사업 참여)
-- 협력회원: 연구기관·대학·공공기관 (안건 제안, 공동 연구 매칭, 발표 기회)
-- 절차: 온라인 신청 → 사무국 검토 → 운영위원회 승인 → 가입 완료
+- 가입 자격·회비·절차는 협의회 회칙에 따르며, 신청서를 보내면 사무국이 안내합니다.
 
 ## 구독 및 기계 판독용 자료
 

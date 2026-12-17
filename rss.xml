@@ -6,7 +6,7 @@
     <atom:link href="https://daejeon-h2.github.io/daejeon-hydrogen-1/rss.xml" rel="self" type="application/rss+xml"/>
     <description>대전수소기업협의회의 공지사항, 활동소식, 협의안건 새 글 알림</description>
     <language>ko-kr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
     <ttl>60</ttl>
 
     <!-- 새 글은 맨 위에 <item>을 추가하고 lastBuildDate를 갱신하세요 -->
@@ -15,48 +15,32 @@
       <link>https://daejeon-h2.github.io/daejeon-hydrogen-1/notice.html#notice-2026-12-homepage</link>
       <guid isPermaLink="true">https://daejeon-h2.github.io/daejeon-hydrogen-1/notice.html#notice-2026-12-homepage</guid>
       <category>공지</category>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <description>공지사항, 활동소식, 협의안건, 추진계획, 자료실을 홈페이지에서 확인할 수 있습니다.</description>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+      <description>협의회 소개, 창립 회원사, 활동소식과 언론 보도를 홈페이지에서 확인할 수 있습니다.</description>
     </item>
     <item>
-      <title>대전수소기업협의회 창립총회 개최</title>
+      <title>씨엔씨티에너지㈜, 창립 회원사로 합류</title>
+      <link>https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-new-member.html</link>
+      <guid isPermaLink="true">https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-new-member.html</guid>
+      <category>회원</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+      <description>도시가스 공급 기업 씨엔씨티에너지㈜가 합류해 창립 회원사가 22개사가 되었습니다.</description>
+    </item>
+    <item>
+      <title>출범식 주제발표 — 수소 R&D 방향과 대전 수소산업 진단</title>
+      <link>https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-keynote.html</link>
+      <guid isPermaLink="true">https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-keynote.html</guid>
+      <category>주제발표</category>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+      <description>한국에너지기술연구원 강경수 단장과 강인용 회장이 수소산업의 방향과 대전의 과제를 발표했습니다.</description>
+    </item>
+    <item>
+      <title>대전수소기업협의회 창립총회·출범식 개최</title>
       <link>https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-founding.html</link>
       <guid isPermaLink="true">https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-founding.html</guid>
       <category>창립총회</category>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
-      <description>창립 회원사 22개사와 함께 대전수소기업협의회가 출범했습니다. 초대 회장에 강인용 회장이 취임했습니다.</description>
-    </item>
-    <item>
-      <title>[협의안건] 수소충전소 운영시간 확대 및 보조금 개선 건의</title>
-      <link>https://daejeon-h2.github.io/daejeon-hydrogen-1/agenda.html#agenda-2026-04</link>
-      <guid isPermaLink="true">https://daejeon-h2.github.io/daejeon-hydrogen-1/agenda.html#agenda-2026-04</guid>
-      <category>협의안건</category>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
-      <description>창립 준비 단계 현장 방문 결과를 바탕으로 충전소 야간 운영 지원과 보조금 지급 기준 개선을 건의하는 안건이 상정되었습니다.</description>
-    </item>
-    <item>
-      <title>수소 모빌리티 기술 세미나 개최</title>
-      <link>https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-10-seminar.html</link>
-      <guid isPermaLink="true">https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-10-seminar.html</guid>
-      <category>세미나</category>
-      <pubDate>Thu, 15 Oct 2026 09:00:00 +0900</pubDate>
-      <description>연료전지 차량 핵심부품 국산화 사례와 지역 공급망 협력 방안을 공유했습니다.</description>
-    </item>
-    <item>
-      <title>지역 수소충전소 현장 방문</title>
-      <link>https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-09-site-visit.html</link>
-      <guid isPermaLink="true">https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-09-site-visit.html</guid>
-      <category>현장방문</category>
-      <pubDate>Thu, 03 Sep 2026 09:00:00 +0900</pubDate>
-      <description>지역 수소충전소 운영 현황과 애로사항을 듣고 개선 과제를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>지역 대학과 수소 인력양성 업무협약 체결</title>
-      <link>https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-07-mou.html</link>
-      <guid isPermaLink="true">https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-07-mou.html</guid>
-      <category>협약</category>
-      <pubDate>Tue, 21 Jul 2026 09:00:00 +0900</pubDate>
-      <description>현장실습, 공동 교육과정 개발, 채용 연계를 함께 추진합니다.</description>
+      <description>대전·충남 수소기업이 모인 대전수소기업협의회가 출범했습니다. 초대 회장에 강인용 에이치앤파워㈜ 대표가 선출됐습니다.</description>
     </item>
   </channel>
 </rss>

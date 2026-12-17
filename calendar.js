@@ -8,14 +8,8 @@
    ※ 아래 일정은 예시입니다. 수정하면 calendar.ics(일정 구독 파일)도 함께 고치세요.
    ========================================================= */
 const CALENDAR_EVENTS = [
-  { date: "2026-12-02", time: "14:00", title: "대전수소기업협의회 창립총회·출범식", place: "대전상공회의소 2층 대회의실", type: "meeting", link: "news-2026-12-founding.html" },
-  { date: "2026-12-04", time: "10:00", title: "정책·제도 분과 회의", place: "협의회 회의실", type: "meeting" },
-  { date: "2026-12-10", time: "15:00", title: "대전시 수소정책 간담회", place: "대전시청 회의실", type: "meeting" },
-  { date: "2026-12-15", time: "13:30", title: "수소 안전관리 실무 교육", place: "(장소 입력)", type: "edu", link: "notice.html#notice-2026-12-safety-edu" },
-  { date: "2026-12-17", time: "17:00", title: "연말 회원사 네트워킹 데이", place: "(장소 입력)", type: "event", link: "notice.html#notice-2026-12-networking" },
-  { date: "2027-01-14", time: "14:00", title: "모빌리티 분과 신년 회의", place: "협의회 회의실", type: "meeting" },
-  { date: "2027-01-21", time: "14:00", title: "2027년 1분기 운영위원회", place: "협의회 회의실", type: "meeting", link: "agenda.html" },
-  { date: "2027-02-05", time: "10:00", title: "창립 회원사 오리엔테이션", place: "협의회 회의실", type: "edu", link: "notice.html#notice-2027-orientation" }
+  { date: "2026-12-02", time: "14:00", title: "대전수소기업협의회 창립총회", place: "대전상공회의소 4층 중회의실", type: "meeting", link: "news-2026-12-founding.html" },
+  { date: "2026-12-02", time: "15:00", title: "대전수소기업협의회 출범식", place: "대전상공회의소 2층 대회의실", type: "event", link: "news-2026-12-founding.html" }
 ];
 
 (function () {
