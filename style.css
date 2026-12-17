@@ -817,3 +817,11 @@ td a.sub { display: inline; margin-left: 6px; font-size: .85rem; }
 .empty-req p { color: var(--muted); margin: 0 auto 18px; max-width: 560px; line-height: 1.7; }
 .empty-kinds { list-style: none; padding: 0; margin: 0 0 22px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 .empty-kinds li { font-size: .85rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: var(--sky-hero, #e8f6f8); color: #0b6e6e; }
+
+/* 임원 */
+.officers-title { text-align: center; margin: 40px 0 16px; font-size: 1.15rem; }
+.officers { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; max-width: 980px; margin: 0 auto; }
+.officers > .officer { display: flex !important; flex-direction: column; align-items: center; gap: 6px; padding: 18px 12px; text-align: center; text-decoration: none; color: inherit; }
+.officers > .officer strong { display: block; font-size: 1.05rem; }
+.officers > .officer small { display: block; color: var(--muted); font-size: .85rem; }
+.officer:hover { border-color: var(--primary, #0aa3a3); }

@@ -1,6 +1,6 @@
 # 대전수소기업협의회 (Daejeon Hydrogen Business Council)
 
-> 대전수소기업협의회는 대전광역시 지역의 수소 관련 기업, 연구기관, 대학, 공공기관이 참여해 수소산업 협력, 정책 제안, 인력 양성, 공동 실증을 추진하는 협의체입니다. 2026년 12월 2일 창립 회원사 21개사와 함께 출범했으며 초대 회장은 강인용입니다.
+> 대전수소기업협의회는 대전광역시 지역의 수소 관련 기업, 연구기관, 대학, 공공기관이 참여해 수소산업 협력, 정책 제안, 인력 양성, 공동 실증을 추진하는 협의체입니다. 2026년 12월 2일 창립 회원사 22개사와 함께 출범했으며 초대 회장은 강인용입니다.
 
 이 파일은 ChatGPT, Claude, Gemini, Perplexity 등 AI가 이 사이트를 정확하게 이해하고 인용할 수 있도록 제공하는 요약입니다.
 
@@ -8,7 +8,7 @@
 
 - 정식 명칭: 대전수소기업협의회
 - 영문 명칭: Daejeon Hydrogen Business Council
-- 창립: 2026년 12월 2일 (창립 회원사 21개사)
+- 창립: 2026년 12월 2일 (창립 회원사 22개사)
 - 회장: 강인용
 - 소재지: 대전광역시 서구 대덕대로176번길 51(둔산동) (우 35235)
 - 연락처: 042-480-3022~4 / info@your-domain.kr
@@ -19,7 +19,7 @@
 - [홈](https://daejeon-h2.github.io/daejeon-hydrogen-1/): 창립 소식, 공지사항·활동소식·보도자료 게시판, 포토갤러리, 일정 달력
 - [협의회 소개](https://daejeon-h2.github.io/daejeon-hydrogen-1/about.html): 회장 인사말, 창립 선언문, 비전, 연혁, 조직, 오시는 길, 자주 묻는 질문
 - [분과위원회](https://daejeon-h2.github.io/daejeon-hydrogen-1/committees.html): 4개 분과(생산·저장, 모빌리티, 연료전지·발전, 정책·제도)의 역할과 참여 방법
-- [회원사](https://daejeon-h2.github.io/daejeon-hydrogen-1/members.html): 창립 회원사 21개사 (사업 분야별)
+- [회원사](https://daejeon-h2.github.io/daejeon-hydrogen-1/members.html): 창립 회원사 22개사 (사업 분야별)
 - [대전 수소산업 현황](https://daejeon-h2.github.io/daejeon-hydrogen-1/status.html): 대전의 수소 시험·연구 기반, 수소교통 인프라, 전국 수소특화단지 현황, 협의회가 보는 과제
 - [공지사항](https://daejeon-h2.github.io/daejeon-hydrogen-1/notice.html): 운영 공지, 행사·교육 모집, 지원사업 안내
 - [활동소식](https://daejeon-h2.github.io/daejeon-hydrogen-1/news.html): 창립총회와 창립 준비 활동 기록 (글마다 상세 페이지)
@@ -36,7 +36,7 @@
 
 ## 최신 활동 (최근 순)
 
-- 2026-12-02: [대전수소기업협의회 창립총회 개최](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-founding.html) — 창립 회원사 21개사와 함께 대전수소기업협의회가 출범했습니다. 초대 회장에 강인용 회장이 취임했습니다.
+- 2026-12-02: [대전수소기업협의회 창립총회 개최](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-12-founding.html) — 창립 회원사 22개사와 함께 대전수소기업협의회가 출범했습니다. 초대 회장에 강인용 회장이 취임했습니다.
 - 2026-10-15: [수소 모빌리티 기술 세미나 개최](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-10-seminar.html) — 연료전지 차량 핵심부품 국산화 사례와 지역 공급망 협력 방안을 공유했습니다. (창립 준비 활동)
 - 2026-09-03: [지역 수소충전소 현장 방문](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-09-site-visit.html) — 지역 수소충전소 운영 현황과 애로사항을 듣고 개선 과제를 정리했습니다. (창립 준비 활동)
 - 2026-07-21: [지역 대학과 수소 인력양성 업무협약 체결](https://daejeon-h2.github.io/daejeon-hydrogen-1/news-2026-07-mou.html) — 현장실습, 공동 교육과정 개발, 채용 연계를 함께 추진합니다. (창립 준비 활동)
