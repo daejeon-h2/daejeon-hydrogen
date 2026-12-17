@@ -284,3 +284,12 @@ document.querySelectorAll("[data-print]").forEach((btn) => {
     try { window.print(); } catch (e) { /* 인쇄가 막힌 화면에서는 브라우저 메뉴의 인쇄를 이용 */ }
   });
 });
+
+/* 소개 영상: 가운데 재생 버튼 */
+document.querySelectorAll('.video-frame').forEach(function (box) {
+  var v = box.querySelector('video'), btn = box.querySelector('.video-play');
+  if (!v || !btn) return;
+  btn.addEventListener('click', function () { var p = v.play(); if (p && p.catch) p.catch(function () {}); });
+  v.addEventListener('play', function () { box.classList.add('playing'); });
+  v.addEventListener('ended', function () { box.classList.remove('playing'); });
+});
