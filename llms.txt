@@ -18,7 +18,6 @@
 
 - [홈](https://daejeon-h2.github.io/daejeon-hydrogen/): 창립 소식, 공지사항·활동소식·보도자료 게시판, 포토갤러리, 일정 달력
 - [협의회 소개](https://daejeon-h2.github.io/daejeon-hydrogen/about.html): 회장 인사, 설립 목적, 연혁, 조직·임원, 오시는 길, 자주 묻는 질문
-- [분과위원회](https://daejeon-h2.github.io/daejeon-hydrogen/committees.html): 4개 분과(생산·저장, 모빌리티, 연료전지·발전, 정책·제도)의 역할과 참여 방법
 - [회원사](https://daejeon-h2.github.io/daejeon-hydrogen/members.html): 회원사 23개사 (사업 분야별)
 - [대전 수소산업 현황](https://daejeon-h2.github.io/daejeon-hydrogen/status.html): 대전의 수소 시험·연구 기반, 수소교통 인프라, 전국 수소특화단지 현황, 출범식 주제발표 요지
 - [공지사항](https://daejeon-h2.github.io/daejeon-hydrogen/notice.html): 협의회 운영 공지

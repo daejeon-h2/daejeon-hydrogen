@@ -86,7 +86,7 @@ const FORM_TEXT = {
   apply: { ok: "참가 신청이 접수되었습니다. 사무국이 확인 메일을 보내 드립니다.", subject: (d) => "[참가 신청] " + (d.event || "") + " - " + (d.company || "") },
   contact: { ok: "문의가 접수되었습니다. 확인 후 답변드리겠습니다.", subject: (d) => "[문의] " + (d.type || "") + " - " + (d.subject || "") },
   request: { ok: "접수되었습니다. 사무국이 확인한 뒤 게시하거나 상대 회원사와 연결해 드립니다.", subject: (d) => "[수요·협력] " + (d.mode || "") + " - " + (d.title || "") },
-  suggest: { ok: "건의가 접수되었습니다. 정책·제도 분과 검토 후 진행 상황을 알려 드립니다.", subject: (d) => "[건의] " + (d.category || "") + " - " + (d.title || "") },
+  suggest: { ok: "건의가 접수되었습니다. 사무국이 확인한 뒤 연락드립니다.", subject: (d) => "[건의] " + (d.category || "") + " - " + (d.title || "") },
   subscribe: { ok: "새 글 알림 신청이 완료되었습니다.", subject: () => "[새 글 알림 신청]" }
 };
 
