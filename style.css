@@ -890,3 +890,7 @@ a.partner strong { font-size: 1.08rem; }
 @media (max-width: 480px) { .en-stats strong { font-size: 1.35rem; } }
 @media (max-width: 1100px) { .en-logo-text { font-size: .98rem; line-height: 1.2; } }
 @media (max-width: 640px) { .en-logo-text { white-space: normal; max-width: 150px; font-size: .9rem; } .site-header .logo { min-width: 0; } }
+/* 홈 숫자 칸 3개 */
+.stats.stats-3 { grid-template-columns: repeat(3, 1fr); max-width: 980px; margin: 0 auto; }
+@media (max-width: 900px) { .stats.stats-3 { grid-template-columns: repeat(3, 1fr); } .stats.stats-3 .stat { padding: 20px 10px; } .stats.stats-3 .stat strong { font-size: 1.7rem; } }
+@media (max-width: 560px) { .stats.stats-3 { grid-template-columns: 1fr; } }
