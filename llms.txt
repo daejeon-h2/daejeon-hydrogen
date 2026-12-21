@@ -31,7 +31,12 @@
 - [회원사 건의함](https://daejeon-h2.github.io/daejeon-hydrogen/suggest.html): 규제·인증·인허가 애로 건의 양식과 처리 절차
 - [행사·교육 참가 신청](https://daejeon-h2.github.io/daejeon-hydrogen/apply.html): 행사·교육 온라인 신청서
 - [문의하기](https://daejeon-h2.github.io/daejeon-hydrogen/contact.html): 사무국 문의 양식
-- [English](https://daejeon-h2.github.io/daejeon-hydrogen/en.html): English overview of the council
+- [English home](https://daejeon-h2.github.io/daejeon-hydrogen/en.html): English home page
+- [English: About](https://daejeon-h2.github.io/daejeon-hydrogen/en-about.html): Purpose, work, officers, partners
+- [English: Members](https://daejeon-h2.github.io/daejeon-hydrogen/en-members.html): Member companies by field
+- [English: News](https://daejeon-h2.github.io/daejeon-hydrogen/en-news.html): News and press coverage
+- [English: Hydrogen in Daejeon](https://daejeon-h2.github.io/daejeon-hydrogen/en-hydrogen.html): Hydrogen facts with sources
+- [English: Contact](https://daejeon-h2.github.io/daejeon-hydrogen/en-contact.html): Secretariat and membership
 
 ## 최신 활동 (최근 순)
 
