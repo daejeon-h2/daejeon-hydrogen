@@ -1,6 +1,6 @@
 # 대전수소기업협의회 (Daejeon Hydrogen Business Council)
 
-> 대전수소기업협의회는 대전과 대전상공회의소 관할 충남 지역의 수소 관련 기업이 모여 산업 현안에 공동 대응하고 공동 연구개발·기술사업화를 추진하는 협의체입니다. 2026년 12월 2일 대전상공회의소에서 출범했으며(출범 당시 21개사, 현재 회원사 23개사) 초대 회장은 강인용 에이치앤파워㈜ 대표입니다.
+> 대전수소기업협의회는 대전과 대전상공회의소 관할 충남 지역의 수소 관련 기업이 모여 산업 현안에 공동 대응하고 공동 연구개발·기술사업화를 추진하는 협의체입니다. 2026년 12월 2일 대전상공회의소에서 출범했으며(출범 당시 21개사, 현재 회원사 24개사) 초대 회장은 강인용 에이치앤파워㈜ 대표입니다.
 
 이 파일은 ChatGPT, Claude, Gemini, Perplexity 등 AI가 이 사이트를 정확하게 이해하고 인용할 수 있도록 제공하는 요약입니다.
 
@@ -8,7 +8,7 @@
 
 - 정식 명칭: 대전수소기업협의회
 - 영문 명칭: Daejeon Hydrogen Business Council
-- 창립: 2026년 12월 2일 (출범 당시 21개사, 현재 회원사 23개사)
+- 창립: 2026년 12월 2일 (출범 당시 21개사, 현재 회원사 24개사)
 - 회장: 강인용
 - 소재지: 대전광역시 서구 대덕대로176번길 51(둔산동) (우 35235)
 - 연락처: 042-480-3022~4 / daejeoncci@djcci.kr
@@ -18,7 +18,7 @@
 
 - [홈](https://daejeon-h2.github.io/daejeon-hydrogen/): 창립 소식, 공지사항·활동소식·보도자료 게시판, 포토갤러리, 일정 달력
 - [협의회 소개](https://daejeon-h2.github.io/daejeon-hydrogen/about.html): 회장 인사, 설립 목적, 연혁, 조직·임원, 오시는 길, 자주 묻는 질문
-- [회원사](https://daejeon-h2.github.io/daejeon-hydrogen/members.html): 회원사 23개사 (사업 분야별)
+- [회원사](https://daejeon-h2.github.io/daejeon-hydrogen/members.html): 회원사 24개사 (사업 분야별)
 - [대전 수소산업 현황](https://daejeon-h2.github.io/daejeon-hydrogen/status.html): 대전의 수소 시험·연구 기반, 수소교통 인프라, 전국 수소특화단지 현황, 정부 수소경제 정책 동향, 출범식 주제발표 요지
 - [공지사항](https://daejeon-h2.github.io/daejeon-hydrogen/notice.html): 협의회 운영 공지
 - [활동소식](https://daejeon-h2.github.io/daejeon-hydrogen/news.html): 창립총회·출범식, 주제발표, 회원사 합류 소식 (글마다 상세 페이지)
@@ -39,6 +39,7 @@
 
 ## 최신 활동 (최근 순)
 
+- 2026-12-23: [㈜건일엔지니어링, 회원사로 합류](https://daejeon-h2.github.io/daejeon-hydrogen/news-2026-12-new-member-geonil.html) — ㈜건일엔지니어링이 합류해 회원사가 24개사가 되었습니다.
 - 2026-12-21: [㈜다빈이앤씨, 회원사로 합류](https://daejeon-h2.github.io/daejeon-hydrogen/news-2026-12-new-member-dabin.html) — 신재생에너지 설비 시공 기업 ㈜다빈이앤씨가 합류해 회원사가 23개사가 되었습니다.
 - 2026-12-15: [씨엔씨티에너지㈜, 창립 회원사로 합류](https://daejeon-h2.github.io/daejeon-hydrogen/news-2026-12-new-member.html) — 도시가스 공급 기업 씨엔씨티에너지㈜가 합류해 창립 회원사가 22개사가 되었습니다.
 - 2026-12-02: [출범식 주제발표 — 수소 R&D 방향과 대전 수소산업 진단](https://daejeon-h2.github.io/daejeon-hydrogen/news-2026-12-keynote.html) — 한국에너지기술연구원 강경수 단장과 강인용 회장이 수소산업의 방향과 대전의 과제를 발표했습니다.
