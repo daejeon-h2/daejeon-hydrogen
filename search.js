@@ -6,13 +6,13 @@
    (활동소식 news-*.html, 회원사 member-*.html 상세 페이지는 목록 링크를 따라 자동으로 포함됩니다)
    ========================================================= */
 (function () {
-  const PAGES = ["index.html", "about.html", "members.html", "status.html", "notice.html",
+  const PAGES = ["index.html", "about.html", "members.html", "status.html", "industry-news.html", "notice.html",
     "news.html", "press.html", "gallery.html", "agenda.html", "plan.html", "resources.html", "join.html",
     "apply.html", "contact.html", "matching.html", "suggest.html", "en.html",
     "privacy.html", "terms.html"];
   const SECTION = {
     "index.html": "홈", "about.html": "협의회 소개", "members.html": "회원사",
-    "status.html": "수소산업 현황", "notice.html": "공지사항", "news.html": "활동소식", "press.html": "보도자료",
+    "status.html": "수소산업 현황", "industry-news.html": "수소산업 뉴스", "notice.html": "공지사항", "news.html": "활동소식", "press.html": "보도자료",
     "gallery.html": "포토갤러리", "agenda.html": "협의안건", "plan.html": "추진 방향", "resources.html": "자료실",
     "join.html": "회원가입", "apply.html": "참가 신청", "contact.html": "문의하기",
     "matching.html": "수요·협력 요청", "suggest.html": "회원사 건의함", "en.html": "English",

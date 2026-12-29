@@ -904,3 +904,15 @@ a.partner strong { font-size: 1.08rem; }
 .md-logo img { height: 64px; width: auto; max-width: 100%; object-fit: contain; }
 .en-mlogo { margin-bottom: 10px; }
 .en-mlogo img { height: 34px; width: auto; display: block; }
+
+/* ---------- 수소산업 뉴스 ---------- */
+.news-item h3 { font-size: 1.15rem; line-height: 1.45; margin: 4px 0 .45em; }
+.news-item h3 a { color: var(--ink); }
+.news-item h3 a:hover { color: var(--teal); }
+.news-item p { margin: 0 0 12px; color: var(--ink-2, #3a4656); }
+.news-outlet { font-weight: 700; color: var(--navy-2); }
+.news-links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: .92rem; font-weight: 600; }
+.news-links a { color: var(--teal); }
+.news-more { margin: 0 0 22px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; background: #f6fbfb; }
+.news-more a { color: var(--ink); }
+.news-more a:hover { color: var(--teal); }
