@@ -916,3 +916,25 @@ a.partner strong { font-size: 1.08rem; }
 .news-more { margin: 0 0 22px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; background: #f6fbfb; }
 .news-more a { color: var(--ink); }
 .news-more a:hover { color: var(--teal); }
+
+/* ---------- 상단 메뉴 펼침 (수소산업 현황 → 수소산업 뉴스) ---------- */
+.nav-item { position: relative; display: flex; align-items: center; }
+.has-drop > a::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 6px; vertical-align: 3px;
+  border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor; transform: rotate(45deg); opacity: .55; }
+.nav-drop { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 10px; z-index: 80; }
+.nav-drop-inner { display: flex; flex-direction: column; gap: 2px; min-width: 168px; padding: 6px; background: #fff;
+  border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 14px 30px rgba(15, 35, 60, .13); }
+.site-nav .nav-drop a { display: block; white-space: nowrap; padding: 10px 14px; font-size: .95rem; }
+.has-drop:hover .nav-drop, .has-drop:focus-within .nav-drop { display: block; }
+@media (max-width: 1099px) and (min-width: 761px) {
+  .nav-drop { display: none !important; }
+  .has-drop > a::after { display: none; }
+}
+@media (max-width: 760px) {
+  .nav-item { flex-direction: column; align-items: stretch; }
+  .has-drop > a::after { display: none; }
+  .nav-drop { display: block; position: static; transform: none; padding: 0; }
+  .nav-drop-inner { min-width: 0; padding: 0 0 0 18px; background: none; border: 0; box-shadow: none; }
+  .site-nav .nav-drop a { padding: 8px 12px; font-size: .92rem; color: var(--muted); }
+  .site-nav .nav-drop a.dup { display: none; }
+}
